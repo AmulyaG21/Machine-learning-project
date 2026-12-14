@@ -1,8 +1,0 @@
-# Trained model artifact (>100 MB GitHub limit)
-*.pkl
-
-# Python / Jupyter caches
-__pycache__/
-.ipynb_checkpoints/
-.venv/
-*.pyc
