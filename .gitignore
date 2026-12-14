@@ -1,9 +1,6 @@
 # Trained model artifact (>100 MB GitHub limit)
 *.pkl
 
-# Large dataset (>100 MB GitHub limit)
-data/turns.csv/
-
 # Python / Jupyter caches
 __pycache__/
 .ipynb_checkpoints/
