@@ -23,8 +23,6 @@ machine learning project/
 └── README.md                 # Project documentation
 ```
 
-> **Note for GitHub:** `model.pkl` (~394 MB) and `data/turns.csv/turns.csv` (~110 MB) exceed GitHub's 100 MB file size limit. Consider adding `*.pkl` and large CSV files to `.gitignore` or tracking them with Git LFS before pushing.
-
 ## Dataset Summary
 
 | File | Rows | Columns | Description |
